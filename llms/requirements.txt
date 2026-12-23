@@ -1,5 +1,5 @@
 # Libraries required for our applications 
-# pip install --upgrade  -r requirements.txt
+# pip install -q --upgrade  -r requirements.txt
 
 
 # ==========================================
