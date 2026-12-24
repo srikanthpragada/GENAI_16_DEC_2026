@@ -21,7 +21,7 @@ while True:
     # messages.append( {"role" : "user", "content" : prompt})
     messages.append(HumanMessage(content=prompt))
     response = model.invoke(messages)
-    print(response.content[0])
+    print(response.content[0]["text"])
     print('-' * 50)
     print(f'Total Tokens : {response.usage_metadata["total_tokens"]}')
    
