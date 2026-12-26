@@ -10,7 +10,8 @@ translator = pipeline(
 prompt = """
 Translate English to Hindi. Give no more details.
 
-How are you today?
+English: How are you today?
+Hindi:
 """
 
 result = translator(prompt, return_full_text=False)
