@@ -3,7 +3,7 @@ from langchain_core.messages import HumanMessage
 model = init_chat_model("gemini-3.1-flash-lite",
                         model_provider="google_genai",
                         temperature=0.9, 
-                        max_output_tokens=150)
+                        max_output_tokens=100)
 response = model.invoke(
-      [HumanMessage(content="Write a short story about Moon")])
+      [HumanMessage(content="Write a short story about Sun")])
 print(response)
